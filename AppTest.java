@@ -1,8 +1,8 @@
 public class AppTest {
     public static void main(String[] args){
-        float a = 20.1;
-        float b = 9.9;
-        float sum = a+b;
+        int a = 20;
+        int b = 10;
+        int sum = a+b;
 
         System.out.println("testing Java Application");
         System.out.println("Value of a is:"+a);
